@@ -1,1 +1,5 @@
+## Background
+After the largest pandemic in our life, we need an extremely relax moments. To travel somewhere, we need to plan a trip to make sure we can spend our leisure time wisely. Many of traveling apps have a lot of informations about attractions, restaurants, and hotels, but not included the assistant to help us plan a trip or order the list of attractions.
+
+## Vision
 For people who want to travel in Thailand and want to find some attractions nearby, our product is a web application that has ability to create trip for our community, find some interesting attractions to travel. Unlike some famous trip website that doesn't have a community to share trip experience and places in the trip with each other. Also unlike other community applications that have various content but ThaiRepose focuses on the specific people that want to travel.
