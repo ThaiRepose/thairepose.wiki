@@ -1,4 +1,4 @@
-# ThaiRepose Project Wiki
+# ![](https://cdn.discordapp.com/attachments/885464393750569001/901836201277919322/image01.png) ThaiRepose Project Wiki
 
 ### Project Document
 [Project Proposal](https://docs.google.com/document/d/1mOMiqBmQl6vW7RYVQD6Gk-mEcFnmdsmku2gpTglZRmE)    
