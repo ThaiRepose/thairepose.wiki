@@ -12,4 +12,10 @@ All tasks are recorded on [Project board for Iteration 1](../projects/1)
 
 ## Retrospective
  - What have we done?
+1. Set up the project repository on GitHub and initialize Django and TailwinCSS.
+2. Finished most of the mockups.
+3. Set up Travis CI and Codecov.
+4. Tested calling [Google Map API](https://developers.google.com/maps).
  - What could be improved?
+1. We committed our work into main without reviewing from team members.
+2. Some commits could have better messages.
