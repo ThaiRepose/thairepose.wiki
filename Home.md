@@ -4,8 +4,8 @@
 [Project Proposal](https://docs.google.com/document/d/1mOMiqBmQl6vW7RYVQD6Gk-mEcFnmdsmku2gpTglZRmE)    
 [[Requirements]]    
 [[Vision Statement]]
-[[Project checklist]](https://docs.google.com/document/d/12oLF6wH6xnCxpRtHZMbSnVHXy6lJ3YwSO2AbnYKVLAI/edit#)    
 
+[Project checklist](https://docs.google.com/document/d/12oLF6wH6xnCxpRtHZMbSnVHXy6lJ3YwSO2AbnYKVLAI/)
 ### Iteration Plan
 [[Iteration 1 Plan]]    
 [[Iteration 2 Plan]]    
