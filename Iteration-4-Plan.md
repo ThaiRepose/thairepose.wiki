@@ -1,4 +1,4 @@
-**Goal**: 
+**Goal**: Trip page that has trip details and let user can create trip and edit trip.
 
 ## Features
 
