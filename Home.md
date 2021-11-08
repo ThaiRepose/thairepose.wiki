@@ -3,7 +3,8 @@
 ### Project Document
 [Project Proposal](https://docs.google.com/document/d/1mOMiqBmQl6vW7RYVQD6Gk-mEcFnmdsmku2gpTglZRmE)    
 [[Requirements]]    
-[[Vision Statement]]    
+[[Vision Statement]]
+[[Project checklist]](https://docs.google.com/document/d/12oLF6wH6xnCxpRtHZMbSnVHXy6lJ3YwSO2AbnYKVLAI/edit#)    
 
 ### Iteration Plan
 [[Iteration 1 Plan]]    
