@@ -18,4 +18,7 @@ All tasks are recorded on [Project board for Iteration 5](../projects/5)
 
 ## Retrospective
  - What have we done?
+1. Trip planner with UI and getting estimated time for each place.
+2. Initialized user profile information.
  - What could be improved?
+1. Our speed to let work finish earlier.
