@@ -20,4 +20,10 @@ All tasks are recorded on [Project board for Iteration 6](../projects/6)
 
 ## Retrospective
  - What have we done?
- - What could be improved?
+1. Finished Trip Organizer.
+2. Selenium testing.
+3. Deployed on Amazon AWS.
+4. Fixed bugs in homepage.
+5. Trip details and Trip blog has complete UI implementation.
+ - What Problem occurred?
+1. In deployment, we need to separate Google API key to be used in Frontend and Backend to restrict key for security.
