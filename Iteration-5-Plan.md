@@ -8,6 +8,7 @@
  - Profile Picture
  - Password
 2. Trip planner has function to help user plan a trip by estimate travel hours.
+3. Suggestion place in place detail.
 
 ## Tasks
 All tasks are recorded on [Project board for Iteration 5](../projects/5)
