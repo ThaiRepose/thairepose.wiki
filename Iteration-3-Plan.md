@@ -22,4 +22,4 @@ All tasks are recorded on [Project board for Iteration 3](../projects/3)
 2. User can see the place information as describe above.
 3. Authentication have been redesigned to compatible with OAuth.
  - What could be improved?
-1. Our laziness can cause our work done about the deadline and be disaster.
+1. We should active about the remaining work more, and also push the work more frequently to let everyone can see progress.
