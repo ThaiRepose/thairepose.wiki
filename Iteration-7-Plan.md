@@ -19,4 +19,8 @@ All tasks are recorded on [Project board for Iteration 7](../projects/7)
 
 ## Retrospective
  - What have we done?
- - What could be improved?
+1. Finished configuration in deployment server.
+2. Added all additional pages.
+3. Test coverage reached more than 80%
+ - What problems occurred?
+1. Path in server has a different structure with our machine so we changed configuration about files path.
