@@ -3,6 +3,7 @@
 ### General
 - Code and Docstring are conforms to PEP8 and Google Python Style Guide.
 - High code Coverage result (Above 80).
+- Exception handling and cleanup (dispose) resources
 - Code has tests.
 
 ### Template
