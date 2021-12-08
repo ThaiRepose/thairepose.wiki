@@ -7,6 +7,7 @@
 - [Project checklist (Google Docs)](https://docs.google.com/document/d/12oLF6wH6xnCxpRtHZMbSnVHXy6lJ3YwSO2AbnYKVLAI/)    
 - [[Code Checklist]]    
 - [[Code Review Procedure]]
+- [Final presentation slide](https://docs.google.com/presentation/d/17DhKn9v1_Z8-Y42ZlklcQsP6VWc2__LadO0pAYsPKhg)
 
 ### Iteration Plan
 - [[Iteration 1 Plan]]    
